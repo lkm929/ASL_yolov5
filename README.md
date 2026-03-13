@@ -4,6 +4,7 @@
 ![實物圖](./source/product.png)
 
 ## 成果影片
+參閱youtube影片 https://youtu.be/GQLv9S1hJqA?si=GhXIhecBgQBEFL32
 
 
 ## 專案簡介
